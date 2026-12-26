@@ -1,9 +1,5 @@
-
 <!-- PROFILE HEADER -->
-
-<p align="center">
-  <img src="data-quote.jpg" width="32%" align="right" alt="Developer Quote">
-</p>
+<img src="./data-quote.jpg" width="32%" align="right" alt="Developer Quote">
 
 # Kaucikan Gajendran
 
@@ -16,6 +12,7 @@ I build web and mobile applications, develop backend services, and explore AI in
 I enjoy working across the development lifecycle — from understanding requirements and designing interfaces to implementing backend logic and integrating databases.
 
 **Currently focused on**
+
 - Full-stack application development with Next.js and React.
 - Backend engineering with Python, Django, and FastAPI.
 - Cross-platform mobile development with React Native.
@@ -24,12 +21,14 @@ I enjoy working across the development lifecycle — from understanding requirem
 
 <p align="left">
   <a href="https://www.linkedin.com/in/kaucikan-g-2434a5296/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:gkaucikan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
+
+<br clear="both">
 
 ---
 
@@ -38,31 +37,31 @@ I enjoy working across the development lifecycle — from understanding requirem
 **Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,js,ts,tailwind" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,js,ts,tailwind" alt="Next.js, React, JavaScript, TypeScript, Tailwind CSS">
 </p>
 
 **Mobile Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=reactnative" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
 </p>
 
 **Backend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,express" alt="Python, Django, FastAPI, Node.js, Express">
 </p>
 
 **Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB">
 </p>
 
 **Development Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman">
 </p>
 
 ---
@@ -77,11 +76,13 @@ I enjoy working across the development lifecycle — from understanding requirem
 
 ---
 
+<!-- Uncomment after adding your project links
 ## Selected Projects
 
-<!-- Add your actual project repositories here -->
+- [Project name](repository-link): one line on what it does
 
 ---
+-->
 
 <p align="center">
   <sub>Curious Mind, Builder's Hands.</sub>
